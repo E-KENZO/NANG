@@ -150,7 +150,7 @@ async function beginPayment() {
 
   if (qrImage) {
     qrImage.src =
-      'https://i.ibb.co/DPYvssnp/IMG-20261228-182303-857.jpg';
+      'https://i.ibb.co/6RNJZ36w/IMG-20261229-210226-657.jpg';
 
     qrImage.onerror = () => {
       alert('មិនអាចទាញរូប KHQR បានទេ។');
