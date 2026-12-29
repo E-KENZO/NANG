@@ -205,9 +205,9 @@ function initBanner() {
   }
 
   const bannerImages = [
-    'https://i.ibb.co/SL2H6by/IMG-20261227-205236-965.jpg',
-    'https://i.ibb.co/Q3c0KM3G/IMG-20261227-205237-257.jpg',
-    'https://i.ibb.co/LzgDRwmS/IMG-20261227-205237-210.jpg'
+    'https://i.ibb.co/DgSF2QMS/IMG-20261229-202529-616.jpg',
+    'https://i.ibb.co/DgSF2QMS/IMG-20261229-202529-616.jpg',
+    'https://i.ibb.co/DgSF2QMS/IMG-20261229-202529-616.jpg'
   ];
 
   const dots = Array.from(document.querySelectorAll('.dot'));
